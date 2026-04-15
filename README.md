@@ -30,14 +30,11 @@ Follow these steps to run the project locally:
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/PallaviRajput1208/task-management_frontend.git
-
-   2. **Navigate to the folder**
+2. **Navigate to the folder**
   `cd react-practice`
-
-  3. **Install the Dependencies**
+3. **Install the Dependencies**
   `npm install`
-  
-  4. **Start the Project**
+4. **Start the Project**
   `npm run dev`
    
    
