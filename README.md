@@ -1,8 +1,43 @@
-# React + Vite
+#  Task Management System (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is the frontend part of the Task Management System, built using **React.js** and **Vite**. It provides a clean and intuitive UI to manage your daily tasks efficiently.
 
-Currently, two official plugins are available:
+##  Key Features
+- **User Authentication:** Secure Login and Signup pages.
+- **Task Dashboard:** View all your tasks in one place.
+- **Task Actions:** Create, Update, and Delete tasks (CRUD).
+- **Filtering:** Filter tasks by status (Completed / Pending).
+- **Responsive Design:** Optimized for both Desktop and Mobile screens.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+##  Tech Stack
+- **Library:** React.js
+- **Build Tool:** Vite (Fast Development & HMR)
+- **Routing:** React Router Dom
+- **HTTP Client:** Axios (for API calls)
+- **State Management:** React Hooks (useState, useEffect)
+
+##  Project Architecture
+The project follows a modular folder structure:
+- `components/`: Reusable UI pieces (Buttons, Inputs, Cards).
+- `pages/`: Full screen views (Home, Login, Signup).
+- `services/`: API integration logic.
+- `layout/`: Common structure like Navbar and Footer.
+
+##  Getting Started
+
+Follow these steps to run the project locally:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/PallaviRajput1208/task-management_frontend.git
+
+   2. **Navigate to the folder**
+  `cd react-practice`
+
+  3. **Install the Dependencies**
+  `npm install`
+  
+  4. **Start the Project**
+  `npm run dev`
+   
+   
